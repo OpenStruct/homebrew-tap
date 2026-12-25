@@ -9,6 +9,7 @@ brew tap openstruct/tap
 brew install dx-tools
 brew install mac-disk-cleaner
 brew install crosspresent
+brew trust --cask openstruct/tap/zipexplorer
 brew install --cask zipexplorer
 ```
 
