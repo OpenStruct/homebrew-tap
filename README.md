@@ -11,6 +11,8 @@ brew install mac-disk-cleaner
 brew install crosspresent
 brew trust --cask openstruct/tap/zipexplorer
 brew install --cask zipexplorer
+brew trust --cask openstruct/tap/mac-disk-cleaner-app
+brew install --cask mac-disk-cleaner-app
 ```
 
 ## Available Formulae
@@ -26,6 +28,7 @@ brew install --cask zipexplorer
 | Cask | Description |
 |------|-------------|
 | `zipexplorer` | Mac app: open password-protected zips (AES), 7z, RAR and tar.gz; create encrypted zips |
+| `mac-disk-cleaner-app` | Mac Disk Cleaner as a Mac app with its own window (the formula is the command-line version) |
 
 ## Usage
 
