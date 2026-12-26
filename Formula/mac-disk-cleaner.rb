@@ -1,5 +1,5 @@
 class MacDiskCleaner < Formula
-  desc "Find and safely delete what's filling your Mac's disk (caches, Xcode, node_modules)"
+  desc "Find and safely delete what fills your Mac's disk: caches, Xcode, node_modules"
   homepage "https://openstruct.github.io/mac-disk-cleaner/"
   url "https://github.com/OpenStruct/mac-disk-cleaner/archive/refs/tags/v1.1.0.tar.gz"
   sha256 "0cd455f67b8bbac65482ed83d006ac8ba83f66412dfd297a2694592d357ea775"
